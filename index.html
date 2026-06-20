@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lotus cake & Chocolate</title>
+    <!-- تضمين Tailwind CSS عبر CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- تضمين مكتبة Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- تضمين خط أميري ليعطي لمسة كلاسيكية للنصوص العربية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital@1&family=Cairo:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; }
+        .serif-title { font-family: 'Amiri', serif; }
+    </style>
+</head>
+<body class="bg-[#fcf8f5] flex items-center justify-center min-h-screen text-stone-700 my-10">
+
+    <!-- الكارد الباريسي الناعم -->
+    <div class="bg-white p-8 rounded-[2rem] shadow-[0_15px_40px_rgba(219,176,160,0.15)] border border-rose-100 max-w-sm w-full mx-4 text-center relative overflow-hidden">
+        
+        <!-- زخرفة خلفية ناعمة -->
+        <div class="absolute -top-12 -left-12 w-32 h-32 bg-rose-50 rounded-full blur-2xl"></div>
+        <div class="absolute -bottom-12 -right-12 w-32 h-32 bg-amber-50 rounded-full blur-2xl"></div>
+
+        <!-- الأيقونة العلوية البديلة للصورة -->
+        <div class="w-16 h-16 bg-rose-50 text-rose-400 rounded-full flex items-center justify-center mx-auto mb-4 border border-rose-100">
+            <i class="fas fa-birthday-cake text-2xl"></i>
+        </div>
+
+        <!-- اسم المحل والوصف -->
+        <h2 class="serif-title text-3xl font-bold text-rose-900 mb-1 italic">Lotus cake & Chocolate</h2>
+        <p class="text-xs uppercase tracking-widest text-amber-600 font-medium mb-4">للشوكولاتة الفاخرة وصناعة الكيك</p>
+        
+        <p class="text-sm text-stone-500 px-2 mb-4 leading-relaxed">
+        وجهتكم لعالم المذاق الفاخر، نُقدّم أشهى أنواع الكيك، الشوكولاتة الفاخرة، المعجنات الطازجة، وضيافات  المناسبات المميزة. 
+        نحرص على الجودة العالية والمذاق الأصيل لنمنحكم تجربة لا تُنسى في كل قطعة.
+        </p>
+
+        <!-- قائمة روابط التواصل المحدثة (List Style) -->
+        <div class="space-y-3 mb-6">
+            
+            <!-- رابط إنستغرام -->
+            <a href="https://www.instagram.com/lotuscake37?igsh=amt1Z3BmNWM3bDc4" class="social-row flex items-center justify-between p-3 bg-stone-50 hover:bg-rose-50/50 border border-stone-100 rounded-xl transition-all duration-300 group" data-name="تصفح أحدث تصاميم الكيك">
+                <div class="flex items-center gap-3">
+                    <span class="w-9 h-9 bg-pink-100 text-pink-600 rounded-lg flex items-center justify-center text-sm group-hover:scale-105 transition-transform">
+                        <i class="fab fa-instagram"></i>
+                    </span>
+                    <span class="text-sm font-medium text-stone-800">ألبوم الصور على إنستغرام</span>
+                </div>
+                <i class="fas fa-chevron-left text-xs text-stone-400 group-hover:translate-x-[-4px] transition-transform"></i>
+            </a>
+
+            <!-- رابط تيك توك الجديد -->
+            <a href="https://www.tiktok.com/@lotus.cake37?_r=1&_t=ZS-97NNVOakUpm" class="social-row flex items-center justify-between p-3 bg-stone-50 hover:bg-stone-100 border border-stone-100 rounded-xl transition-all duration-300 group" data-name="شاهد كواليس صناعة حلوياتنا">
+                <div class="flex items-center gap-3">
+                    <span class="w-9 h-9 bg-stone-900 text-white rounded-lg flex items-center justify-center text-sm group-hover:scale-105 transition-transform">
+                        <i class="fab fa-tiktok"></i>
+                    </span>
+                    <span class="text-sm font-medium text-stone-800">حسابنا على تيك توك</span>
+                </div>
+                <i class="fas fa-chevron-left text-xs text-stone-400 group-hover:translate-x-[-4px] transition-transform"></i>
+            </a>
+
+            <!-- رابط تلغرام الجديد -->
+            <a href="https://t.me/lotuscak2025" class="social-row flex items-center justify-between p-3 bg-stone-50 hover:bg-sky-50/50 border border-stone-100 rounded-xl transition-all duration-300 group" data-name="انضم لقناتنا لمتابعة العروض اليومية">
+                <div class="flex items-center gap-3">
+                    <span class="w-9 h-9 bg-sky-100 text-sky-600 rounded-lg flex items-center justify-center text-sm group-hover:scale-105 transition-transform">
+                        <i class="fab fa-telegram-plane"></i>
+                    </span>
+                    <span class="text-sm font-medium text-stone-800">قناتنا على التلغرام</span>
+                </div>
+                <i class="fas fa-chevron-left text-xs text-stone-400 group-hover:translate-x-[-4px] transition-transform"></i>
+            </a>
+
+            <!-- رابط واتساب -->
+            <a href="https://wa.me/905366200279" class="social-row flex items-center justify-between p-3 bg-stone-50 hover:bg-emerald-50/40 border border-stone-100 rounded-xl transition-all duration-300 group" data-name="احجز موعداً لتصميم كيكة مناسبتك">
+                <div class="flex items-center gap-3">
+                    <span class="w-9 h-9 bg-emerald-100 text-emerald-600 rounded-lg flex items-center justify-center text-sm group-hover:scale-105 transition-transform">
+                        <i class="fab fa-whatsapp"></i>
+                    </span>
+                    <span class="text-sm font-medium text-stone-800">حجوزات وطلبات الواتساب</span>
+                </div>
+                <i class="fas fa-chevron-left text-xs text-stone-400 group-hover:translate-x-[-4px] transition-transform"></i>
+            </a>
+
+            <!-- رابط المنيو -->
+            <!-- <a href="#" class="social-row flex items-center justify-between p-3 bg-stone-50 hover:bg-amber-50/50 border border-stone-100 rounded-xl transition-all duration-300 group" data-name="شاهد قائمة الحلويات والضيافة المتاحة">
+                <div class="flex items-center gap-3">
+                    <span class="w-9 h-9 bg-amber-100 text-amber-600 rounded-lg flex items-center justify-center text-sm group-hover:scale-105 transition-transform">
+                        <i class="fas fa-book-open"></i>
+                    </span>
+                    <span class="text-sm font-medium text-stone-800">قائمة الأسعار والمنيو</span>
+                </div>
+                <i class="fas fa-chevron-left text-xs text-stone-400 group-hover:translate-x-[-4px] transition-transform"></i>
+            </a> -->
+
+        </div>
+
+        <!-- نص تفاعلي مرن -->
+        <p id="hint-text" class="text-xs text-stone-400 h-4 transition-all duration-300">الطعم الذي يترك أثراً، والجودة التي تستحقونها.🤍</p>
+
+    </div>
+
+    <!-- كود JavaScript للتفاعل السلس -->
+    <script>
+        const socialRows = document.querySelectorAll('.social-row');
+        const hintText = document.getElementById('hint-text');
+        const originalText = "أهلاً بك في عالمنا اللذيذ 🤍";
+
+        socialRows.forEach(row => {
+            row.addEventListener('mouseenter', () => {
+                hintText.textContent = row.getAttribute('data-name');
+                hintText.classList.remove('text-stone-400');
+                hintText.classList.add('text-rose-600', 'font-medium');
+            });
+
+            row.addEventListener('mouseleave', () => {
+                hintText.textContent = originalText;
+                hintText.classList.remove('text-rose-600', 'font-medium');
+                hintText.classList.add('text-stone-400');
+            });
+        });
+    </script>
+</body>
+</html>
